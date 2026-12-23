@@ -27,7 +27,7 @@ If you use this dataset in your research please do not forget to cite: <br/>
   number      = {TR-2025-0001},
   address     = {NJ, USA},
   month       = Apr.,
-  url         = {https://github.com/semihyagli/STL10-Labeled/blob/main/Etiqueta_GamifiedDataLabeling_TechReport.pdf},
+  url         = {https://github.com/semihyagli/STL10-Labeled/blob/main/Etiqueta_TechReport.pdf},
   institution = {AI Data Label},
 }
 ```
